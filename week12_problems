@@ -1,0 +1,158 @@
+// //question 1
+#include <iostream>
+using namespace std;
+// int findMax(int *arr, int size) {
+//     int maxValue = *arr;
+//         for (int i = 1; i < size; i++) {
+//             if (*(arr + i) > maxValue) {
+//                 maxValue = *(arr + i);
+//             }
+//         }
+//         return maxValue;
+//     }
+// int main() {
+//     int heights[]={150,165,172,160,180};
+//     int size = sizeof(heights) / sizeof(heights[0]);
+//     int maxHeight = findMax(heights, size);
+//     cout<"Maximum heights:"<<maxHeight<<endl;
+//     return 0;
+// }
+
+
+// //question 2
+// int main(){
+// int a,b;
+// cout<<"Enter the values for a and b:"<<endl;
+// cin>>a>>b;
+// int *ptrA = &a;
+// int *ptrB = &b;
+// cout <<"Value stored in ptrA: "<<*ptrA<<endl;
+// cout <<"Value stord in ptrB: "<<*ptrB<<endl;
+// return 0;
+// }
+
+// //question3
+// int main() {
+//     int n;
+//     cout <<"Enter number of element:"<<endl;
+//     cin>>n;
+//
+//     int *arr =new int[n];
+//     for (int i=0; i<n; i++) {
+//         cout<<"Enter the value"<<i+1<<": ";
+//         cin>>arr[i];
+//     }
+//     int *ptrMax=&arr[0];
+//     for (int i=1; i<n; i++) {
+//         if (arr[i]>*ptrMax) {
+//             ptrMax=&arr[i];
+//         }
+//     }
+//     cout<<"Maximum value:"<<*ptrMax<<endl;
+//     cout<<"Pointer to max l=value (address)"<<ptrMax<<endl;
+//     delete[] arr;
+//     return 0;
+// }
+
+
+// //question 4
+// #include <iostream>
+// using namespace std;
+// #define val 33.3;
+// #define number 50;
+// int a;
+// int& fun(){
+//     return a;
+// }
+// int foo(){
+//     return a; }
+// int main() {
+//     int n1=9,n2=11, *ptr_1= nullptr, *ptr_2= nullptr, k=0;
+//     double t;
+//     t = val;
+//     fun()=number;
+//     cout<<a<<" "<<n2+1<<" "<<t-1<<" "<<n1-1<<endl;
+// }
+
+// //question 5
+// int main() {
+//     int arr[10] = {3,56,34,23,8,45,29,90,78,6};
+//     int *ptrA = arr;
+//     for (int i=0,i<10; i++) {
+//         cout<<"Address: "<<(ptrA+1)<<"   Value"<<(*ptrA+1)<<endl;
+//     }
+//     return 0;
+// }
+
+// //question 6
+// int main() {
+//     int message = 42;
+//     int *ptr =&message;
+//     cout<<"Secret message: "<<*ptr<<endl;
+//     return 0;
+// }
+
+// //question 7
+// float calculateAverage(int *arr, int size) {
+//     int sum = 0;
+//     int *ptr = arr;
+//     for (int i = 0; i < size; i++) {
+//         sum += *(ptr + i);
+//     }
+//     return static_cast<float>(sum) / size;
+// }
+// int main() {
+//     int scores[] = {88, 76, 90, 85, 92};
+//     int size = sizeof(scores) / sizeof(scores[0]);
+//     float average = calculateAverage(scores, size);
+//     printf("Average Score: %.2f\n", average);
+//     return 0;
+// }
+
+
+// //question 8
+// int main() {
+//     int treasures[] = {10, 20, 30, 40, 50};
+//     int size = sizeof(treasures) / sizeof(treasures[0]);
+//     int *ptr = treasures;
+//     ptr = ptr + (size - 1);
+//     cout << "Last treasure value: " << *ptr << endl;
+//     return 0;
+// }
+
+// //question 9
+// int main() {
+//     int score = 75;
+//     int *ptr = &score;
+//     cout << "Original score: " << score << endl;
+//     *ptr = *ptr + 10;
+//     cout << "Updated score: " << score << endl;
+//     return 0;
+// }
+
+// //question 10
+// void reverseArray(int *arr, int size) {
+//     int *start = arr;
+//     int *end = arr + size - 1;
+//     while (start < end) {
+//         int temp = *start;
+//         *start = *end;
+//         *end = temp;
+//         start++;
+//         end--;
+//     }
+// }
+// int main() {
+//     int numbers[] = {1, 2, 3, 4, 5};
+//     int size = sizeof(numbers) / sizeof(numbers[0]);
+//     cout << "Original array: ";
+//     for (int i = 0; i < size; i++)
+//         cout << numbers[i] << " ";
+//     cout << endl;
+//     reverseArray(numbers, size);
+//     cout << "Reversed array: ";
+//     for (int i = 0; i < size; i++)
+//         cout << numbers[i] << " ";
+//     cout << endl;
+//     return 0;
+// }
